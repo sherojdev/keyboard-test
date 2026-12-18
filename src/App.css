@@ -2,12 +2,10 @@
 
 .design {
   min-height: 100vh;
-  background: linear-gradient(150deg, #1e1b4b, #7c3aed, #f472b6);
+  background: linear-gradient(135deg, #ade8f4, #ebf2fa, #68d8d6);
 }
 
 .navbar {
-  display: flex;
-  align-items: center;
   background-color: transparent;
   color: #f0f6f6;
 }
@@ -21,9 +19,13 @@
 .navbar .ant-menu-item-selected {
   display: flex;
   align-items: center;
-  background: rgba(66, 208, 221, 0.923) !important;
-  border: 5px solid white;
+  background: #ffdd13 !important;
+  border: 5px solid #fb5607;
   margin-top: 2px;
+}
+
+.navbar .anticon-windows{
+  color:rgb(0, 0, 0)
 }
 
 .navbar-menu {
@@ -42,69 +44,62 @@
 
 .inner-workspace {
   background: linear-gradient(to bottom, #0f172a, #334155);
-  min-height: 580;
   padding: 14px 16px;
-  height: 39vw;
-  width: 90vw;
 }
 
 .base {
-  text-align: center;
   background: transparent;
   color: white;
 }
 
-.faq {
-  min-height: 100vh;
-  background:
-    radial-gradient(55% 30% at 25% 88%,
-      rgba(148, 163, 184, 0.15),
-      transparent 90%),
-    radial-gradient(60% 32% at 78% 78%,
-      rgba(100, 116, 139, 0.15),
-      transparent 90%),
-    radial-gradient(45% 25% at 50% 60%,
-      rgba(203, 213, 225, 0.15),
-      transparent 90%),
-    linear-gradient(to bottom, #1e293b 0%, #0f172a 50%, #000 100%);
-  color: #f3f7ff;
+.ant-layout-header{
+  padding: 10px;
+  height: 90px;
+}
+
+.ant-layout-footer{
+  margin: 10px;
+  padding: 5px;
+  align-self: center;
+}
+
+.ant-collapse{
+  border: none;
 }
 
 .ant-collapse-body {
   color: #f3f7ff;
   background: #343a40;
   font-weight: 700;
+  border-radius: 15px;
+  cursor: default;
 }
 
 .ant-collapse-header {
-  color: #f3f7ff;
+  color: #0f0f0f;
   font-weight: 700;
 }
 
 .ant-collapse-title {
-  color: #f0f6f6;
+  color: #0f0f0f;
+}
+
+:where(.css-dev-only-do-not-override-1y106cm).ant-collapse>.ant-collapse-item {
+    border-bottom: none;
+}
+
+.ant-collapse-expand-icon{
+  color: #10100f;
+}
+
+.ant-menu-overflow{
+  padding-bottom: 4px;
 }
 
 #display-box {
-  height: 130px;
-  width: 70vw;
-  background-color: #e6ebe4;
-  color: black;
   font-size: 1rem;
 }
 
-.return-text {
-  height: 30px;
-  width: 10vw;
-  position: relative;
-  top: 50px;
-  left: 60px;
+#return-text {
   font-family: "Franklin Gothic Medium", "Arial Narrow", "Arial", "sans-serif";
-  border-radius: 3%;
-  background-color: #3dda09;
-  color: black;
-  font-size: 1rem;
-  margin-bottom: 30px;
-  border: 3px solid #253237;
-  visibility: hidden;
 }
