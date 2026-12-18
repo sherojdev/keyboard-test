@@ -2,11 +2,12 @@
 
 .design-mac {
   min-height: 100vh;
-  background: linear-gradient(135deg, #ffd1dc, #fff0f3, #ff8fab);
+  background: linear-gradient(90deg,rgba(255, 201, 229, 1) 6%, rgba(252, 202, 232, 1) 50%, rgba(255, 214, 233, 1) 100%);
 }
 
 .navbar-mac {
-  background-color: transparent;
+  background: linear-gradient(90deg,rgba(255, 227, 242, 1) 6%, rgba(255, 224, 243, 1) 50%, rgba(255, 230, 242, 1) 100%);
+  box-shadow: 0 0 0 3px #c383bd;
   color: #f0f6f6;
   display: flex; 
   align-Items: center;
@@ -21,7 +22,7 @@
   display: flex;
   align-items: center;
   background: #3b1f2b !important;
-  border: 5px solid #ff0000;
+  border: 5px solid #fc032c;
   margin-top: 2px;
 }
 
@@ -41,7 +42,7 @@
 }
 
 .inner-workspace-mac {
-  background: linear-gradient(135deg, #e6d5c3, #c8b5a0, #a98467);
+  background: linear-gradient(135deg, #292a6e, #243b72, #182848);
   padding: 14px 16px;
 }
 
@@ -64,19 +65,6 @@
   border: none;
 }
 
-.ant-collapse-body {
-  color: #131720;
-  background: rgb(34, 149, 221);
-  font-weight: 700;
-  text-align: left;
-}
-
-.ant-collapse-header {
-  color: #696767;
-  font-weight: 700;
-  text-align: left;
-}
-
 .ant-collapse-title{
   color: #131315;
 }
@@ -90,7 +78,7 @@
 }
 #display-box-mac {
   color: rgb(255, 255, 255);
-  font-size: 1rem;
+
 }
 
 #return-text-mac {
