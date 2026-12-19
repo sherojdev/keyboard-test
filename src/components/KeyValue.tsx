@@ -1,4 +1,4 @@
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState } from "react";
 
 const KeyValue = () => {
   const [text, setText] = useState<string[]>([]);
