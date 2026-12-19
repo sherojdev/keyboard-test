@@ -8,7 +8,7 @@
 .navbar {
   background: linear-gradient(135deg, #e5f0f3, #e3e8ee, #e9f3f2);
   color: #f0f6f6;
-  box-shadow: 0 0 0 3px #8ecada;
+  box-shadow: 0 0 0 1px #8ecada;
 }
 
 .navbar .ant-menu-item {
@@ -25,8 +25,8 @@
   margin-top: 2px;
 }
 
-.navbar .anticon-windows{
-  color:rgb(0, 0, 0)
+.navbar .anticon-windows {
+  color: rgb(0, 0, 0);
 }
 
 .navbar-menu {
@@ -53,24 +53,24 @@
   color: white;
 }
 
-.ant-layout-header{
+.ant-layout-header {
   padding: 10px;
   height: 90px;
 }
 
-.ant-layout-footer{
+.ant-layout-footer {
   margin: 10px;
   padding: 5px;
   align-self: center;
 }
 
-.ant-collapse{
+.ant-collapse {
   border: none;
 }
 
 .ant-collapse-body {
   color: #191e2c;
-  background: rgb(161, 206, 235);
+  background: rgb(255, 255, 255);
   font-weight: 700;
   text-align: left;
   cursor: default;
@@ -86,15 +86,16 @@
   color: #0f0f0f;
 }
 
-:where(.css-dev-only-do-not-override-1y106cm).ant-collapse>.ant-collapse-item {
+:where(.css-dev-only-do-not-override-1y106cm).ant-collapse
+  > .ant-collapse-item {
   border-bottom: none;
 }
 
-.ant-collapse-expand-icon{
+.ant-collapse-expand-icon {
   color: #10100f;
 }
 
-.ant-menu-overflow{
+.ant-menu-overflow {
   padding-bottom: 4px;
 }
 
@@ -105,4 +106,3 @@
 #return-text {
   font-family: "Franklin Gothic Medium", "Arial Narrow", "Arial", "sans-serif";
 }
-

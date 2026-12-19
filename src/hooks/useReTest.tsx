@@ -1,23 +1,17 @@
 import { useEffect } from "react";
 
 export default function Retest() {
-   
-    useEffect(() => {
-        let card = document.querySelectorAll<HTMLButtonElement>(".card");
-        let test = document.querySelector<HTMLButtonElement>(".test");
-        const onClear = (e: MouseEvent) => {
-            
-            card.forEach((btn) => { 
-            btn.style.background = "";
-            btn.style.color = "";
-            btn.style.border = "";                                      
-        })
-    }
-        test!.addEventListener("click", onClear);
-        return () => test!.removeEventListener("click", onClear);
-    }, [])
+  useEffect(() => {
+    let card = document.querySelectorAll<HTMLButtonElement>(".card");
+    let test = document.querySelector<HTMLButtonElement>(".test");
+    const onClear = (e: MouseEvent) => {
+      card.forEach((btn) => {
+        btn.style.background = "";
+        btn.style.color = "";
+        btn.style.border = "";
+      });
+    };
+    test!.addEventListener("click", onClear);
+    return () => test!.removeEventListener("click", onClear);
+  }, []);
 }
-
-
-
-        

@@ -2,21 +2,31 @@
 
 .design-mac {
   min-height: 100vh;
-  background: linear-gradient(90deg,rgba(255, 201, 229, 1) 6%, rgba(252, 202, 232, 1) 50%, rgba(255, 214, 233, 1) 100%);
+  background: linear-gradient(
+    90deg,
+    rgba(255, 201, 229, 1) 6%,
+    rgba(252, 202, 232, 1) 50%,
+    rgba(255, 214, 233, 1) 100%
+  );
 }
 
 .navbar-mac {
-  background: linear-gradient(90deg,rgba(255, 227, 242, 1) 6%, rgba(255, 224, 243, 1) 50%, rgba(255, 230, 242, 1) 100%);
-  box-shadow: 0 0 0 3px #c383bd;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 227, 242, 1) 6%,
+    rgba(255, 224, 243, 1) 50%,
+    rgba(255, 230, 242, 1) 100%
+  );
+  box-shadow: 0 0 0 1px #c383bd;
   color: #f0f6f6;
-  display: flex; 
-  align-Items: center;
+  display: flex;
+  align-items: center;
 }
 
 .navbar-mac .ant-menu-item {
   background: transparent !important;
-  display: flex; 
-  align-Items: center;
+  display: flex;
+  align-items: center;
 }
 .navbar-mac .ant-menu-item-selected {
   display: flex;
@@ -36,7 +46,6 @@
   min-width: 0;
 }
 
-
 .workspace-mac {
   background: transparent;
 }
@@ -52,7 +61,7 @@
   color: rgb(16, 11, 11);
 }
 
-.project-mac{
+.project-mac {
   color: #1d3557;
 }
 
@@ -61,24 +70,24 @@
   background: transparent;
 }
 
-.ant-collapse{
+.ant-collapse {
   border: none;
 }
 
-.ant-collapse-title{
+.ant-collapse-title {
   color: #131315;
 }
 
-:where(.css-dev-only-do-not-override-1y106cm).ant-collapse>.ant-collapse-item {
-    border-bottom: none;
+:where(.css-dev-only-do-not-override-1y106cm).ant-collapse
+  > .ant-collapse-item {
+  border-bottom: none;
 }
 
-.container-faq{
-   color: #1d3557;
+.container-faq {
+  color: #1d3557;
 }
 #display-box-mac {
   color: rgb(255, 255, 255);
-
 }
 
 #return-text-mac {
