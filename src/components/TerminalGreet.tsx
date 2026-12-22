@@ -85,7 +85,7 @@ const TerminalGreet = () => {
     
     return(
     <>
-      <div ref={loadingGreet} className="2xl:pt-3 2xl:text-center xl:text-center lg:text-center md:text-center sm:text-center text-center bg-transparent 2xl:text-[1.5rem] 2xl:text-[#3dda09] xl:text-[#3dda09] lg:text-[#3dda09] md:text-[#3dda09] sm:text-[#3dda09] text-[#3dda09] font-['VT323']"></div>
+      <div ref={loadingGreet} className="2xl:text-center xl:text-center lg:text-center md:text-center sm:text-center text-center bg-transparent 2xl:text-[1.5rem] 2xl:text-white xl:text-white lg:text-white md:text-white sm:text-white text-white font-['VT323'] 2xl:mr-2 xl:mr-2 lg:mr-2 md:mr-1 sm:mr-1 mr-1"></div>
     </>
     )
 }

@@ -5,7 +5,6 @@ export default interface winVarietyData {
   fontSize?: string;
   position?: string;
   right?: string;
-  left?: string;
   bottom?:  string;
   paddingTop?: string;
   margin?: string;

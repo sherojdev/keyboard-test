@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-export default function Retest() {
+export default function RetestLever() {
   useEffect(() => {
     let card = document.querySelectorAll<HTMLButtonElement>(".card");
     let test = document.querySelector<HTMLButtonElement>(".test");
