@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+.design-mac {
+  min-height: 100vh;
+  background: linear-gradient(90deg,rgba(255, 201, 229, 1) 6%, rgba(252, 202, 232, 1) 50%, rgba(255, 214, 233, 1) 100%);
+}
+
+.navbar-mac {
+  background: linear-gradient(90deg,rgba(255, 227, 242, 1) 6%, rgba(255, 224, 243, 1) 50%, rgba(255, 230, 242, 1) 100%);
+  box-shadow: 0 0 0 3px #c383bd;
+  color: #f0f6f6;
+  display: flex; 
+  align-Items: center;
+}
+
+.navbar-mac .ant-menu-item {
+  background: transparent !important;
+  display: flex; 
+  align-Items: center;
+}
+.navbar-mac .ant-menu-item-selected {
+  display: flex;
+  align-items: center;
+  background: #3b1f2b !important;
+  border: 5px solid #fc032c;
+  margin-top: 2px;
+}
+
+.navbar-menu-mac {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  color: #f0f6f6;
+  margin-left: 20px;
+  flex: 1;
+  min-width: 0;
+}
+
+.workspace-mac {
+  background: transparent;
+}
+
+.inner-workspace-mac {
+  background: linear-gradient(135deg, #292a6e, #243b72, #182848);
+  padding: 14px 16px;
+}
+
+.base-mac {
+  text-align: center;
+  background: transparent;
+  color: rgb(16, 11, 11);
+}
+
+.project-mac{
+  color: #1d3557;
+}
+
+.faq-mac {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.design-mac .ant-collapse{
+  border: none;
+}
+
+.design-mac .ant-collapse-title{
+  color: #131315;
+}
+
+.design-mac .ant-collapse > .ant-collapse-item {
+    border-bottom: none;
+}
+
+.design-mac .container-faq{
+   color: #930382;
+}
+#display-box-mac {
+  color: rgb(255, 255, 255);
+
+}
+.design-mac .ant-collapse-body {
+  background-color: #d63892;
+}
+
+#return-text-mac {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", "Arial", "sans-serif";
+}
