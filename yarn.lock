@@ -412,6 +412,11 @@
     "@eslint/core" "^1.2.1"
     levn "^0.4.1"
 
+"@fontsource/vt323@^5.3.1":
+  version "5.3.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/vt323/-/vt323-5.3.1.tgz#294af6a911158443b02f3258252f11bcc7e9b958"
+  integrity sha512-UM/neITYKqD6cuuc12as+f0EMMWmBSGkMJJKkqvdknrV/GMccu7fgb/2oxKJbK5N/HV9Euln7FM1X65dPeAH0Q==
+
 "@humanfs/core@^0.19.2":
   version "0.19.2"
   resolved "https://registry.yarnpkg.com/@humanfs/core/-/core-0.19.2.tgz#a8272ca03b2acf492670222b2320b6c421bfde60"

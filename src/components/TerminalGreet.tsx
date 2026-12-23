@@ -41,7 +41,7 @@ const TerminalGreet = () => {
     };
 
     useEffect(()=>{
-        const logGreet = (e: Event) => { 
+        const logGreet = () => { 
             if (loadingGreet.current !== null &&time > 5 && time <= 12){
                loadingGreet.current.innerText = `${greetings.morning[Math.floor(Math.random() * greetings.morning.length)]}`;
                setGreet([

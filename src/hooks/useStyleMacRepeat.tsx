@@ -5,8 +5,8 @@ export default function useStyleMacRepeat() {
   useEffect(() => {
     let card = document.querySelectorAll<HTMLButtonElement>(".card");
     const onMacRepeat = (e: KeyboardEvent) => {
-      card.forEach((btn) => {
         e.preventDefault();
+      card.forEach((btn) => { 
         if (
           btn.getAttribute("data-key")?.toUpperCase() === e.code.toUpperCase()
         ){

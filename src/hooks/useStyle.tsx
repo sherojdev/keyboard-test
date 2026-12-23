@@ -4,8 +4,8 @@ export default function useNewStyle() {
   useEffect(() => {
     let card = document.querySelectorAll<HTMLButtonElement>(".card");
     const onChange = (e: KeyboardEvent) => {
-      card.forEach((btn) => {
-        e.preventDefault();
+      e.preventDefault();
+      card.forEach((btn) => {   
         if (
           btn.getAttribute("data-key")?.toUpperCase() === e.code.toUpperCase()
         ){
