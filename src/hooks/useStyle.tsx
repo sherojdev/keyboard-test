@@ -12,14 +12,14 @@ export default function useNewStyle() {
             if(greet){
                greet.remove();
             }
-            card.forEach((btn) => {
-                e.preventDefault();
-                if (animation && e.code==="") {
-                        animation.innerHTML += `<div id="return-text" class="m-2 rounded-xl h-[30px] w-[10vw]">Numlock</div>`
+            e.preventDefault();
+                if (animation && e.code===""){ 
+                     animation.innerHTML += `<div id="return-text" class="m-2 rounded-xl h-[30px] w-[10vw]">Numlock</div>`
                         setTimeout(() => {
                         document.getElementById("return-text")!.remove();
                          }, 800);
-                        }  
+                        } 
+            card.forEach((btn) => {
                 if (btn.getAttribute("data-key")?.toUpperCase() === e.code.toUpperCase()) {
                     btn.style.background = "linear-gradient(145deg, #F472B6, #FB923C)";
                     btn.style.color = "white";

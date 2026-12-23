@@ -5,7 +5,7 @@ export default function Retestmac() {
     useEffect(() => {
        let mbutton = document.querySelectorAll<HTMLButtonElement>(".button");
        let test = document.querySelector<HTMLButtonElement>(".test");
-        const onClear = (e: MouseEvent) => {
+        const onClear = () => {
             mbutton.forEach((btn) => { 
                  btn.style.background = "";
                  btn.style.color = "";

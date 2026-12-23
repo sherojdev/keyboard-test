@@ -36,7 +36,6 @@
   min-width: 0;
 }
 
-
 .workspace-mac {
   background: transparent;
 }
@@ -61,24 +60,27 @@
   background: transparent;
 }
 
-.ant-collapse{
+.design-mac .ant-collapse{
   border: none;
 }
 
-.ant-collapse-title{
+.design-mac .ant-collapse-title{
   color: #131315;
 }
 
-:where(.css-dev-only-do-not-override-1y106cm).ant-collapse>.ant-collapse-item {
+.design-mac .ant-collapse > .ant-collapse-item {
     border-bottom: none;
 }
 
-.container-faq{
-   color: #1d3557;
+.design-mac .container-faq{
+   color: #930382;
 }
 #display-box-mac {
   color: rgb(255, 255, 255);
 
+}
+.design-mac .ant-collapse-body {
+  background-color: #d63892;
 }
 
 #return-text-mac {
