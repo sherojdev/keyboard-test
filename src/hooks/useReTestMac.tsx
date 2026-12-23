@@ -11,7 +11,7 @@ export default function Retestmac() {
                 btn.style.color = "";
                 btn.style.border = "";
              });
-            document.querySelectorAll("#return-text").forEach((entry) => entry.remove());
+            document.querySelectorAll("#return-text-mac").forEach((entry) => entry.remove());
         }
 
         test!.addEventListener("click", onClear);
