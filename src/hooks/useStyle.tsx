@@ -13,7 +13,7 @@ export default function useNewStyle() {
                greet.remove();
             }
             e.preventDefault();
-                if (animation && e.code===""){ 
+                 if (animation && e.code === "") {
                      animation.innerHTML += `<div id="return-text" class="m-2 rounded-xl h-[30px] w-[10vw]">Numlock</div>`
                         setTimeout(() => {
                         document.getElementById("return-text")!.remove();

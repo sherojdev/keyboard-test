@@ -7,11 +7,12 @@ export default function Retest() {
         let test = document.querySelector<HTMLButtonElement>(".test");
         const onClear = () => {
             
-            card.forEach((btn) => { 
-            btn.style.background = "";
-            btn.style.color = "";
-            btn.style.border = "";                                      
-        })
+          card.forEach((btn) => {
+                 btn.style.background = "";
+                 btn.style.color = "";
+                 btn.style.border = "";
+             });
+            document.querySelectorAll("#return-text").forEach((entry) => entry.remove());
     }
         test!.addEventListener("click", onClear);
         return () => test!.removeEventListener("click", onClear);

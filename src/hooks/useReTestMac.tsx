@@ -7,10 +7,11 @@ export default function Retestmac() {
        let test = document.querySelector<HTMLButtonElement>(".test");
         const onClear = () => {
             mbutton.forEach((btn) => { 
-                 btn.style.background = "";
-                 btn.style.color = "";
-                 btn.style.border = "";      
-        })
+                btn.style.background = "";
+                btn.style.color = "";
+                btn.style.border = "";
+             });
+            document.querySelectorAll("#return-text").forEach((entry) => entry.remove());
         }
 
         test!.addEventListener("click", onClear);
