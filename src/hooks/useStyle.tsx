@@ -3,6 +3,7 @@ import { useEffect } from "react";
 export default function useNewStyle() {
   useEffect(() => {
     let card = document.querySelectorAll<HTMLButtonElement>(".card");
+   
     const onChange = (e: KeyboardEvent) => {
       e.preventDefault();
       card.forEach((btn) => {   

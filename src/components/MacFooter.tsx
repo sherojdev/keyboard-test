@@ -69,7 +69,7 @@ const faqitems: CollapseProps["items"] = [
   },
   {
     key: "4",
-    label: "Is my typing recorded or stored??",
+    label: "Is my typing recorded or stored?",
     children: <p>{faq4}</p>,
   },
   {

@@ -3,7 +3,7 @@ import { nanoid } from "nanoid" ;
 
 const KeyValue = () => {
   const [text, setText] = useState<string[]>([]);
-
+  
   useEffect(() => {
     const logValue = (e: KeyboardEvent) => {
       if (e.code !== "") {

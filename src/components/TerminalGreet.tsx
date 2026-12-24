@@ -4,6 +4,7 @@ import greetingData from "../types/greetingData.ts"
 
 const TerminalGreet = () => {
     const [greet, setGreet] = useState<string[]>([])
+    const [greeting, setGreeting] = useState<boolean>(false);
     let loadingGreet = useRef<HTMLDivElement>(null)
     let time: number = new Date().getHours();
 
@@ -41,6 +42,7 @@ const TerminalGreet = () => {
     };
 
     useEffect(()=>{
+        setGreeting(true);
         const logGreet = () => { 
             if (loadingGreet.current !== null &&time > 5 && time <= 12){
                loadingGreet.current.innerText = `${greetings.morning[Math.floor(Math.random() * greetings.morning.length)]}`;
@@ -85,7 +87,7 @@ const TerminalGreet = () => {
     
     return(
     <>
-      <div ref={loadingGreet} className="2xl:text-center xl:text-center lg:text-center md:text-center sm:text-center text-center bg-transparent 2xl:text-[1.5rem] 2xl:text-white xl:text-white lg:text-white md:text-white sm:text-white text-white font-['VT323'] 2xl:mr-2 xl:mr-2 lg:mr-2 md:mr-1 sm:mr-1 mr-1"></div>
+      {greeting &&  <div ref={loadingGreet} className="2xl:text-center xl:text-center lg:text-center md:text-center sm:text-center text-center bg-transparent 2xl:text-[1.5rem] 2xl:text-white xl:text-white lg:text-white md:text-white sm:text-white text-white font-['VT323'] 2xl:mr-2 xl:mr-2 lg:mr-2 md:mr-1 sm:mr-1 mr-1"></div>}
     </>
     )
 }
